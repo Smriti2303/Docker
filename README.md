@@ -1,3 +1,9 @@
+## Interactive portfolio demo
+
+[**Interactive simulation — open in browser**](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=docker)
+
+This is a browser-only, synthetic-data demonstration of the project concept. It is not a deployment of the original backend, database or model. [View the complete project library](https://smriti2303.github.io/smriti-portfolio/#all).
+
 # 🚀 Docker Experiment 10: Bakery Foundation Example on Windows 🍞
 
 ## Overview
